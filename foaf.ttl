@@ -5,7 +5,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 @prefix social: <https://users.dcc.uchile.cl/~ahogan/social.ttl#> .
-@prefix : <https://raw.githubusercontent.com/cxmilavg/lab10/main/foaf.ttl#> .
+@prefix : <https://raw.githubusercontent.com/cxmilavg/Watos/main/foaf.ttl#> .
 
 <> a foaf:PersonalProfileDocument ;
    dc:title "Lab 10" ;
