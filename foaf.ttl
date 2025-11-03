@@ -7,11 +7,15 @@
 <> a foaf:PersonalProfileDocument ;
    dc:title "Lab 10" ;
    dc:creator :cxmilavg ;
-   dc:date "2025-11-03"^^<http://www.w3.org/2001/XMLSchema#date> ;
+   dc:date "2025-11-03"^^xsd:date ;
    foaf:primaryTopic :cxmilavg .
 
 :cxmilavg a foaf:Person ;
+   rdfs:label "Camila Vera Gallardo" ;
+   rdfs:comment "Estudiante de Ingeniería Civil Eléctrica de la Universidad de Chile"@es , "Electrical Engineering Student at the University of Chile"@en ;
    foaf:name "Camila Vera Gallardo" ;
+   foaf:givenName "Camila" ;
+   foaf:familyName "Vera Gallardo" ;
    foaf:age 23 ;
    foaf:img <https://media.licdn.com/dms/image/v2/D4D03AQEzwwlAv8NZ7w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1694146446089?e=1763596800&v=beta&t=KcU4iX25QStubpVeQKNupUwldujahQGRrQieGeSCEdw> ;
    foaf:homepage <https://www.linkedin.com/in/camila-vera-gallardo-13962115b> ;
