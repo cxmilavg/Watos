@@ -1,0 +1,33 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix social: <https://users.dcc.uchile.cl/~ahogan/social.ttl#> .
+@prefix : <https://raw.githubusercontent.com/cxmilavg/lab10/main/foaf.ttl#> .
+
+<> a foaf:PersonalProfileDocument ;
+   dc:title "Lab 10" ;
+   dc:creator :cxmilavg ;
+   dc:date "2025-11-03"^^<http://www.w3.org/2001/XMLSchema#date> ;
+   foaf:primaryTopic :cxmilavg .
+
+:cxmilavg a foaf:Person ;
+   foaf:name "Camila Vera Gallardo" ;
+   foaf:age 23 ;
+   foaf:img <https://media.licdn.com/dms/image/v2/D4D03AQEzwwlAv8NZ7w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1694146446089?e=1763596800&v=beta&t=KcU4iX25QStubpVeQKNupUwldujahQGRrQieGeSCEdw> ;
+   foaf:homepage <https://www.linkedin.com/in/camila-vera-gallardo-13962115b> ;
+   foaf:knows 
+       <http://users.dcc.uchile.cl/~ahogan/foaf.ttl#ah>,
+       <http://raw.githubusercontent.com/juansebm/lab10_webofdata/main/foaf.ttl#juanvale>,
+       <http://raw.githubusercontent.com/Marmaduke23/watos/refs/heads/main/foaf.ttl#jjj>,
+       <https://raw.githubusercontent.com/damson999/lab10/main/foaf.ttl#daniel> ;
+   foaf:interest 
+       dbr:Semantic_Web,
+       dbr:Renewable_energy,
+       dbr:Sustainability,
+       dbr:Machine_learning ;
+   social:hasSpiritAnimal dbr:Cat ;
+   social:likesMovie dbr:Pride_and_Prejudice, dbr:The_Notebook ;
+   social:hasFavouritePlatonicSolid dbr:Icosahedron ;
+   foaf:myersBriggs "INFP" ;
+   foaf:based_near dbr:Santiago ;
+   foaf:schoolHomepage <https://www.uchile.cl> .
