@@ -1,6 +1,9 @@
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dbr: <http://dbpedia.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
 @prefix social: <https://users.dcc.uchile.cl/~ahogan/social.ttl#> .
 @prefix : <https://raw.githubusercontent.com/cxmilavg/lab10/main/foaf.ttl#> .
 
